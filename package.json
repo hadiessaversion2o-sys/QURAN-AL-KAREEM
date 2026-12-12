@@ -1,0 +1,32 @@
+{
+  "name": "quran-app",
+  "version": "1.1.0",
+  "description": "تطبيق القرآن الكريم - قراءة وتلاوة مع مزامنة الآيات",
+  "main": "main.js",
+  "author": "Quran App",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "electron": "22.3.27",
+    "electron-builder": "24.13.3",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/android": "^6.1.2"
+  },
+  "build": {
+    "appId": "com.quranapp.reader",
+    "productName": "QuranApp",
+    "directories": { "output": "dist" },
+    "files": ["main.js", "preload.js", "src/**/*", "build/icon.png"],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        { "target": "nsis", "arch": ["x64", "ia32"] },
+        { "target": "portable", "arch": ["x64"] }
+      ]
+    },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
+  }
+}

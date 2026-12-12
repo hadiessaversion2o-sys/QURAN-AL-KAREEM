@@ -1,0 +1,6 @@
+{
+  "appId": "com.quranapp.reader",
+  "appName": "القرآن الكريم",
+  "webDir": "src",
+  "server": { "androidScheme": "https" }
+}

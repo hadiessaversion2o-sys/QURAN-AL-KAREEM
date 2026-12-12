@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src https:; connect-src https:">
+<title>القرآن الكريم</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><span class="logo">۞</span><h1>القرآن الكريم</h1></div>
+  <div class="search"><input id="search" type="search" placeholder="ابحث باسم السورة أو رقمها…" autocomplete="off"></div>
+  <ul id="surahList"><li class="msg">جارٍ تحميل السور…</li></ul>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<main class="main">
+  <header class="topbar">
+    <button class="icon-btn menu" id="menuBtn" aria-label="القائمة">☰</button>
+    <div class="spacer"></div>
+    <button class="icon-btn" id="fontMinus" title="تصغير الخط">أ-</button>
+    <button class="icon-btn" id="fontPlus" title="تكبير الخط">أ+</button>
+    <button class="icon-btn wide" id="theme">☀️ نهاري</button>
+  </header>
+
+  <section class="reader" id="reader">
+    <article class="mushaf" id="page">
+      <div class="welcome">
+        <div class="orn">۞</div>
+        <h2>بسم الله الرحمن الرحيم</h2>
+        <p>اختر سورة من القائمة لبدء القراءة والاستماع</p>
+      </div>
+    </article>
+  </section>
+
+  <nav class="pager">
+    <button class="btn ghost" id="prev">➡ السابق</button>
+    <div class="pg"><span id="pageNo">—</span><div class="track"><i id="bar"></i></div></div>
+    <button class="btn ghost" id="next">التالي ⬅</button>
+  </nav>
+
+  <footer class="dock">
+    <button class="btn" id="play">▶ تشغيل التلاوة</button>
+    <button class="btn ghost" id="download">⬇ تنزيل</button>
+    <audio id="audio" controls preload="none"></audio>
+  </footer>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
